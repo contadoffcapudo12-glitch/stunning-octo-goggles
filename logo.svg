@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 90" width="280" height="90">
+  <defs>
+    <!-- Gradientes para efeito 3D -->
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00ff88;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#00e676;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#00cc6a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00a152;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="ballGradient" x1="20%" y1="20%" x2="80%" y2="80%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="40%" style="stop-color:#f8f8f8;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#e8e8e8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d0d0d0;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="shadowGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0.2" />
+    </linearGradient>
+    
+    <!-- Filtros para efeitos 3D -->
+    <filter id="textShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="3" dy="3" stdDeviation="2" flood-color="#000000" flood-opacity="0.5"/>
+      <feDropShadow dx="1" dy="1" stdDeviation="1" flood-color="#00ff88" flood-opacity="0.3"/>
+    </filter>
+    
+    <filter id="ballShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="4" dy="4" stdDeviation="3" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+    
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background com gradiente sutil -->
+  <rect width="280" height="90" fill="url(#shadowGradient)" rx="10" opacity="0.1"/>
+  
+  <!-- Bola de futebol 3D -->
+  <g transform="translate(25, 20)">
+    <!-- Sombra da bola -->
+    <ellipse cx="25" cy="45" rx="20" ry="8" fill="#000000" opacity="0.2"/>
+    
+    <!-- Bola principal -->
+    <circle cx="25" cy="25" r="22" fill="url(#ballGradient)" stroke="#333" stroke-width="1.5" filter="url(#ballShadow)"/>
+    
+    <!-- Padrão hexagonal da bola -->
+    <g stroke="#333" stroke-width="1.2" fill="none">
+      <!-- Pentagon central -->
+      <polygon points="25,10 32,15 29,24 21,24 18,15" fill="#333" opacity="0.8"/>
+      
+      <!-- Hexágonos ao redor -->
+      <polygon points="25,10 18,15 12,12 16,5 23,7"/>
+      <polygon points="25,10 32,15 38,12 34,5 27,7"/>
+      <polygon points="18,15 21,24 15,32 8,29 12,12"/>
+      <polygon points="32,15 29,24 35,32 42,29 38,12"/>
+      <polygon points="21,24 29,24 33,35 25,40 17,35"/>
+    </g>
+    
+    <!-- Highlight na bola -->
+    <ellipse cx="20" cy="18" rx="6" ry="4" fill="#ffffff" opacity="0.6" transform="rotate(-20 20 18)"/>
+  </g>
+  
+  <!-- Texto FUTEMAX com efeito 3D -->
+  <g transform="translate(70, 30)">
+    <!-- Sombra do texto (camada de trás) -->
+    <text x="3" y="33" font-family="Arial Black, sans-serif" font-size="32" font-weight="900" fill="#000000" opacity="0.3">FUTEMAX</text>
+    
+    <!-- Texto principal -->
+    <text x="0" y="30" font-family="Arial Black, sans-serif" font-size="32" font-weight="900" fill="url(#textGradient)" filter="url(#textShadow)">FUTEMAX</text>
+    
+    <!-- Highlight no texto -->
+    <text x="0" y="30" font-family="Arial Black, sans-serif" font-size="32" font-weight="900" fill="url(#textGradient)" opacity="0.3">
+      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="3s" repeatCount="indefinite"/>
+    </text>
+  </g>
+  
+  <!-- Subtitle HD -->
+  <g transform="translate(70, 55)">
+    <text x="0" y="15" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#00ff88" filter="url(#glow)">HD STREAMING</text>
+  </g>
+  
+  <!-- Elementos decorativos -->
+  <g transform="translate(240, 20)">
+    <!-- Estrelas animadas -->
+    <circle cx="0" cy="0" r="2" fill="#00ff88" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" values="0;360" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    
+    <circle cx="15" cy="10" r="1.5" fill="#00cc6a" opacity="0.6">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    
+    <circle cx="8" cy="25" r="1" fill="#00e676" opacity="0.7">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Linha decorativa embaixo -->
+  <line x1="70" y1="75" x2="250" y2="75" stroke="url(#textGradient)" stroke-width="2" opacity="0.6"/>
+  
+  <!-- Pontos decorativos na linha -->
+  <circle cx="80" cy="75" r="2" fill="#00ff88"/>
+  <circle cx="240" cy="75" r="2" fill="#00ff88"/>
+</svg>

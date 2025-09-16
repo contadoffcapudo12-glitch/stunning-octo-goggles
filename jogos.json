@@ -1,0 +1,50 @@
+[
+  {
+    "confronto": "Flamengo vs Palmeiras",
+    "stream": "https://streamingaqui.com/iframe123",
+    "banner": "https://cdn.site.com/banner-flamengo-vs-palmeiras.jpg",
+    "data": "2025-01-20",
+    "horario": "16:00",
+    "campeonato": "Brasileirão"
+  },
+  {
+    "confronto": "Real Madrid vs Barcelona",
+    "stream": "https://streamingaqui.com/iframe456",
+    "banner": "https://cdn.site.com/banner-real-vs-barca.jpg",
+    "data": "2025-01-20",
+    "horario": "17:00",
+    "campeonato": "La Liga"
+  },
+  {
+    "confronto": "Corinthians vs São Paulo",
+    "stream": "https://streamingaqui.com/iframe789",
+    "banner": "https://cdn.site.com/banner-corinthians-vs-saopaulo.jpg",
+    "data": "2025-01-21",
+    "horario": "15:30",
+    "campeonato": "Brasileirão"
+  },
+  {
+    "confronto": "Manchester City vs Liverpool",
+    "stream": "https://streamingaqui.com/iframe101",
+    "banner": "https://cdn.site.com/banner-city-vs-liverpool.jpg",
+    "data": "2025-01-21",
+    "horario": "14:00",
+    "campeonato": "Premier League"
+  },
+  {
+    "confronto": "Boca Juniors vs River Plate",
+    "stream": "https://streamingaqui.com/iframe202",
+    "banner": "https://cdn.site.com/banner-boca-vs-river.jpg",
+    "data": "2025-01-22",
+    "horario": "20:00",
+    "campeonato": "Libertadores"
+  },
+  {
+    "confronto": "Bayern Munich vs Borussia Dortmund",
+    "stream": "https://streamingaqui.com/iframe303",
+    "banner": "https://cdn.site.com/banner-bayern-vs-dortmund.jpg",
+    "data": "2025-01-22",
+    "horario": "16:30",
+    "campeonato": "Bundesliga"
+  }
+]
